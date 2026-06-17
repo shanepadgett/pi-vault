@@ -87,12 +87,16 @@ Thumbs.db
 .stylelintcache
 .prettier-cache
 
-# Pi package local state / generated bundles
-.pi/
+# Pi generated/local state and packaged bundles
 .pi-cache/
 .pi-local/
 .pi-output/
 .pi-sandbox/
+.pi/sessions/
+.pi/cache/
+.pi/tmp/
+.pi/temp/
+.pi/logs/
 *.pi-pack
 *.tgz
 
