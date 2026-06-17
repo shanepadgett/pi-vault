@@ -3,6 +3,10 @@ node = "22.19.0"
 "npm:@biomejs/biome" = "2.3.5"
 "npm:markdownlint-cli2" = "0.22.1"
 
+[settings]
+jobs = 1
+task_output = "quiet"
+
 [tasks.check]
 description = "Run Biome, TypeScript, and Markdown checks"
 depends = ["check:biome", "check:types", "check:markdown"]
